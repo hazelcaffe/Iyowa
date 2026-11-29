@@ -37,9 +37,9 @@
 		"site": "pnpm --filter @iyowa/site build"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.8",
+		"@biomejs/biome": "2.6.9",
 		"@playwright/test": "1.65.1",
-		"@types/node": "26.6.6",
+		"@types/node": "26.6.11",
 		"typescript": "7.0.2"
 	}
 }
