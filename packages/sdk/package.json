@@ -26,15 +26,15 @@
 		"@mercuryworkshop/proxy-transports": "1.0.2",
 		"@mercuryworkshop/scramjet": "2.1.0",
 		"@mercuryworkshop/wisp-js": "0.5.3",
-		"cborg": "4.5.8",
-		"ipaddr.js": "2.3.0",
+		"cborg": "7.0.0",
+		"ipaddr.js": "2.5.0",
 		"libcurl.js": "0.7.5",
 		"wbn": "0.0.10",
 		"wbn-sign": "0.3.3",
-		"ws": "8.23.0"
+		"ws": "8.23.1"
 	},
 	"devDependencies": {
-		"@types/ws": "8.18.1",
+		"@types/ws": "8.18.2",
 		"esbuild": "0.28.2",
 		"wbn-sign-v1": "npm:wbn-sign@0.1.3"
 	}
