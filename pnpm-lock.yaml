@@ -188,8 +188,8 @@ importers:
         specifier: 2.1.0
         version: 2.1.0
       '@mercuryworkshop/wisp-js':
-        specifier: 0.5.3
-        version: 0.5.3
+        specifier: 0.5.4
+        version: 0.5.4
       cborg:
         specifier: 4.5.8
         version: 4.5.8
@@ -575,8 +575,8 @@ packages:
   '@mercuryworkshop/scramjet@2.1.0':
     resolution: {integrity: sha512-z2d0Lfak0KnuTKVJLBeAWuvW8DWXOwvGCwlBYoIwacVbSeNwoQcU06vRtY/ke1gbUtiRkhCT6VOL/cc8M1Yo3w==}
 
-  '@mercuryworkshop/wisp-js@0.5.3':
-    resolution: {integrity: sha512-kEvnBt57x0g39HPatsYWXXboDYx79/eQxuGD2Ym9c5+LFGbKZa2Hbv6neBhwhlS23u73Y6ZTFqb2VVJNUoejGg==}
+  '@mercuryworkshop/wisp-js@0.5.4':
+    resolution: {integrity: sha512-3pBWmg2L0oMXlwPXZOwzXWhYZjwLo+TOPL8Prv50n5fqdSFQOjWvYCapIInXSjZkJc6L6eO9/PJYMFe1DmwNfg==}
     hasBin: true
 
   '@napi-rs/wasm-runtime@1.2.6':
@@ -1341,6 +1341,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
 snapshots:
 
   '@babel/runtime@7.29.15': {}
@@ -1551,12 +1563,12 @@ snapshots:
       idb: 8.0.4
       parse-domain: 8.4.2
 
-  '@mercuryworkshop/wisp-js@0.5.3':
+  '@mercuryworkshop/wisp-js@0.5.4':
     dependencies:
       bufferutil: 4.2.0
       commander: 15.1.0
       ipaddr.js: 2.5.0
-      ws: 8.23.0(bufferutil@4.2.0)
+      ws: 8.23.1(bufferutil@4.2.0)
     transitivePeerDependencies:
       - utf-8-validate
 
@@ -2134,5 +2146,9 @@ snapshots:
       mime: 2.6.0
 
   ws@8.23.0(bufferutil@4.2.0):
+    optionalDependencies:
+      bufferutil: 4.2.0
+
+  ws@8.23.1(bufferutil@4.2.0):
     optionalDependencies:
       bufferutil: 4.2.0

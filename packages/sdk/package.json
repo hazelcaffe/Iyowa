@@ -25,7 +25,7 @@
 	"dependencies": {
 		"@mercuryworkshop/proxy-transports": "1.0.2",
 		"@mercuryworkshop/scramjet": "2.1.0",
-		"@mercuryworkshop/wisp-js": "0.5.3",
+		"@mercuryworkshop/wisp-js": "0.5.4",
 		"cborg": "4.5.8",
 		"ipaddr.js": "2.3.0",
 		"libcurl.js": "0.7.5",
